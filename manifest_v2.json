@@ -24,39 +24,39 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "0.10.0",
+      "version": "1.0.0",
       "file_name": "downloads/SlipstreamKart-Band10NFC-3.1.33.face",
-      "versionCode": 2560
+      "versionCode": 65536
     },
     "xmb10nfc": {
-      "version": "0.10.0",
+      "version": "1.0.0",
       "file_name": "downloads/SlipstreamKart-Band10NFC-3.1.33.face",
-      "versionCode": 2560
+      "versionCode": 65536
     },
     "xmb10p": {
-      "version": "0.10.0",
+      "version": "1.0.0",
       "file_name": "downloads/SlipstreamKart-Band10Pro-3.101.043.face",
-      "versionCode": 2560
+      "versionCode": 65536
     },
     "xmb11": {
-      "version": "0.10.0",
+      "version": "1.0.0",
       "file_name": "downloads/SlipstreamKart-Band11-4.100.211.face",
-      "versionCode": 2560
+      "versionCode": 65536
     },
     "xmb11nfc": {
-      "version": "0.10.0",
+      "version": "1.0.0",
       "file_name": "downloads/SlipstreamKart-Band11-4.100.211.face",
-      "versionCode": 2560
+      "versionCode": 65536
     },
     "xmb9": {
-      "version": "0.10.0",
+      "version": "1.0.0",
       "file_name": "downloads/SlipstreamKart-Band9-3.1.35.face",
-      "versionCode": 2560
+      "versionCode": 65536
     },
     "xmb9p": {
-      "version": "0.10.0",
+      "version": "1.0.0",
       "file_name": "downloads/SlipstreamKart-Band9Pro-3.1.190.face",
-      "versionCode": 2560
+      "versionCode": 65536
     }
   },
   "ext": {
