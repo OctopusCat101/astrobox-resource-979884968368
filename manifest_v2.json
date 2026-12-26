@@ -1,0 +1,65 @@
+{
+  "item": {
+    "id": "979884968368",
+    "restype": "watchface",
+    "name": "逐风卡丁车",
+    "description": "# 逐风卡丁车\n\n一款卡丁车竞速游戏，在不同赛道上驾驶、过弯并争夺名次。\n\n## 游戏特色\n- 六条赛道：晴海湾、落日峡谷、霓虹港、雪松岭、熔火工厂和樱风町。\n- 可切换追车和第一人称视角，支持触屏或倾斜操控。\n- 空中技巧、护盾和车库涂装。\n- 三站杯赛，每站五车、两圈。\n\n### 支持设备\n\n| 设备 | 支持固件 |\n|---|---|\n| 小米手环 9 | 3.1.35 |\n| 小米手环 9 Pro | 3.1.190 |\n| 小米手环 10 NFC | 3.1.33 |\n| 小米手环 10 Pro | 3.101.043 |\n| 小米手环 11 | 4.100.211 |\n\n**⚠️ 购买必读：原生游戏请务必自行核对手环型号及固件版本，未列出的型号与固件暂无法使用。因个人未看清兼容性导致无法使用，不接受退款。禁止询问lowiq问题浪费dev时间。在爱发电正常购买后，AstroBox 绑定购买所用的爱发电账号，资源会正常自动激活。没有自动激活就等我有空补发。**",
+    "preview": [
+      "media/01-Views.png",
+      "media/02-Coast.png",
+      "media/03-Night.png",
+      "media/04-Corners.png",
+      "media/05-Items.png",
+      "media/06-Cup.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/AstroBox.webp",
+    "author": [
+      {
+        "name": "JellyCat101",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.10.0",
+      "file_name": "downloads/SlipstreamKart-Band10NFC-3.1.33.face",
+      "versionCode": 2560
+    },
+    "xmb10nfc": {
+      "version": "0.10.0",
+      "file_name": "downloads/SlipstreamKart-Band10NFC-3.1.33.face",
+      "versionCode": 2560
+    },
+    "xmb10p": {
+      "version": "0.10.0",
+      "file_name": "downloads/SlipstreamKart-Band10Pro-3.101.043.face",
+      "versionCode": 2560
+    },
+    "xmb11": {
+      "version": "0.10.0",
+      "file_name": "downloads/SlipstreamKart-Band11-4.100.211.face",
+      "versionCode": 2560
+    },
+    "xmb11nfc": {
+      "version": "0.10.0",
+      "file_name": "downloads/SlipstreamKart-Band11-4.100.211.face",
+      "versionCode": 2560
+    },
+    "xmb9": {
+      "version": "0.10.0",
+      "file_name": "downloads/SlipstreamKart-Band9-3.1.35.face",
+      "versionCode": 2560
+    },
+    "xmb9p": {
+      "version": "0.10.0",
+      "file_name": "downloads/SlipstreamKart-Band9Pro-3.1.190.face",
+      "versionCode": 2560
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
