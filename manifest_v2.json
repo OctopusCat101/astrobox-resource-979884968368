@@ -25,37 +25,37 @@
   "downloads": {
     "xmb10": {
       "version": "3.0.0",
-      "file_name": "downloads/RollingSky-Band10NFC-3.1.33.face",
+      "file_name": "downloads/SlipstreamKart-Band10NFC-3.1.33.face",
       "versionCode": 196608
     },
     "xmb10nfc": {
       "version": "3.0.0",
-      "file_name": "downloads/RollingSky-Band10NFC-3.1.33.face",
+      "file_name": "downloads/SlipstreamKart-Band10NFC-3.1.33.face",
       "versionCode": 196608
     },
     "xmb10p": {
       "version": "3.0.0",
-      "file_name": "downloads/RollingSky-Band10Pro-3.101.043.face",
+      "file_name": "downloads/SlipstreamKart-Band10Pro-3.101.043.face",
       "versionCode": 196608
     },
     "xmb11": {
       "version": "3.0.0",
-      "file_name": "downloads/RollingSky-Band11-4.100.211.face",
+      "file_name": "downloads/SlipstreamKart-Band11-4.100.211.face",
       "versionCode": 196608
     },
     "xmb11nfc": {
       "version": "3.0.0",
-      "file_name": "downloads/RollingSky-Band11-4.100.211.face",
+      "file_name": "downloads/SlipstreamKart-Band11-4.100.211.face",
       "versionCode": 196608
     },
     "xmb9": {
       "version": "3.0.0",
-      "file_name": "downloads/RollingSky-Band9-3.1.35.face",
+      "file_name": "downloads/SlipstreamKart-Band9-3.1.35.face",
       "versionCode": 196608
     },
     "xmb9p": {
       "version": "3.0.0",
-      "file_name": "downloads/RollingSky-Band9Pro-3.1.190.face",
+      "file_name": "downloads/SlipstreamKart-Band9Pro-3.1.190.face",
       "versionCode": 196608
     }
   },
